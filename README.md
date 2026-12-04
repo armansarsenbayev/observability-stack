@@ -1,7 +1,7 @@
-# lab14-observability
+# observability-stack
 
-Practice 14: a small Flask app with RED metrics and JSON logs, monitored by Prometheus,
-Alertmanager, Grafana, Loki and Grafana Alloy. **Track B: Docker Compose.**
+A small Flask app with RED metrics and JSON logs, monitored by Prometheus,
+Alertmanager, Grafana, Loki and Grafana Alloy, all running in Docker Compose.
 
 ## Start
 
